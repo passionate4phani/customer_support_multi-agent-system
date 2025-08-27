@@ -47,17 +47,20 @@ customer_service_chatbot/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/customer_support_mas.git
-   cd customer_support_mas
+   git clone https://github.com/passionate4phani/customer_support_multi-agent-system
+   cd customer_support_multi-agent-system
 
 2. **Create a virtual environment**
+    ```bash
     conda create -n abc python=3.10 -y
     conda activate abc
 
 3. **Install dependencies**
+    ```bash
     pip install -r requirements.txt
 
     
 4. **Start the Streamlit app**
+    ```bash
     streamlit run app.py
 
