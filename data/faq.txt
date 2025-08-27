@@ -1,0 +1,17 @@
+Q: I was charged twice
+A: If you were charged twice, please provide your transaction ID.
+
+Q: How do I get a refund?
+A: Refunds are processed within 5–7 business days.
+
+Q: I forgot my password
+A: Click 'Forgot Password' on the login page to reset your password.
+
+Q: I cannot log in
+A: Try clearing cache or using another browser.
+
+Q: What are your working hours?
+A: Our customer support is available 24/7.
+
+Q: How can I contact support?
+A: You can reach us at support@example.com.
